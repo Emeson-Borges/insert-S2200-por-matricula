@@ -1,0 +1,4 @@
+UPDATE esocial.historico h
+SET evento_id = s.id
+FROM esocial.s2200 s
+WHERE h.idevento = s.idevento;
